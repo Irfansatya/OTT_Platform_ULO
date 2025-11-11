@@ -4,17 +4,11 @@ import { toggleFilmInDaftarSaya, isFilmInDaftarSaya } from '../../../Store/store
 import close from '../Trailer/assets/close.svg';
 import audio from '../Trailer/assets/audioJudul.svg';
 import hd from '../Trailer/assets/hdJudul.svg';
-import add from '../Trailer/assets/plus.svg';
 import putar from '../Trailer/assets/play.svg';
-import like from '../Trailer/assets/like.svg';
-import like2 from '../Trailer/assets/likeActive.svg';
-import suara from '../Trailer/assets/suaraNyala.svg';
-import suara2 from '../Trailer/assets/suaraMati.svg';
 import delapanbelas from '../Trailer/assets/18Tentang.svg';
 
 
 const PopupTrailer = (props) => {
-    const [isPopupVisiblePlus, setIsPopupVisiblePlus] = createSignal(false);
     const [isPopupVisibleLike, setIsPopupVisibleLike] = createSignal(false);
     const [isPlusActive, setIsPlusActive] = createSignal(false);
     const [isLikeActive, setIsLikeActive] = createSignal(false);
